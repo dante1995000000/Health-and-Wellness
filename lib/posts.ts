@@ -129,7 +129,7 @@ export const posts: Post[] = [
       "Thyroid function shapes your cycle more than most people realize. Here's the hormone connection doctors often miss.",
     category: "Hormones & Cycle",
     readTime: "9 min read",
-    date: "2026-08-15",
+    date: "2026-08-10",
     height: "tall",
     image:
       "https://images.unsplash.com/photo-1767972463825-96eaa9e0766b?q=80&w=1200&auto=format&fit=crop",
@@ -162,7 +162,7 @@ export const posts: Post[] = [
       "Male fertility depends on more than most men think. Here's what actually affects sperm health, backed by research.",
     category: "Men's Health",
     readTime: "9 min read",
-    date: "2026-08-20",
+    date: "2026-08-10",
     height: "medium",
     image:
       "https://images.unsplash.com/photo-1551117425-5e0f451ca10e?q=80&w=1200&auto=format&fit=crop",
@@ -195,7 +195,7 @@ export const posts: Post[] = [
       "Men's mental health struggles often go unspoken. Here's why so many suffer in silence, and what actually helps.",
     category: "Men's Health",
     readTime: "9 min read",
-    date: "2026-08-25",
+    date: "2026-08-10",
     height: "tall",
     image:
       "https://images.unsplash.com/photo-1697980060888-60eceb7fa798?q=80&w=1200&auto=format&fit=crop",
