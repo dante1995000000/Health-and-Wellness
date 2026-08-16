@@ -94,7 +94,7 @@ export const posts: Post[] = [
       "Progesterone gets far less attention than estrogen. Here's why this overlooked hormone matters just as much for women's health.",
     category: "Hormones & Cycle",
     readTime: "9 min read",
-    date: "2026-08-15",
+    date: "2026-08-16",
     height: "tall",
     image:
       "https://images.unsplash.com/photo-1535997018565-142937b9e38d?q=80&w=1200&auto=format&fit=crop",
